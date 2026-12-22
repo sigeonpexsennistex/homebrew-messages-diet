@@ -18,6 +18,9 @@ cask "messages-diet" do
     system_command "/usr/bin/xattr",
                    args: ["-dr", "com.apple.quarantine", "/Applications/Messages Diet.app"],
                    sudo: false
+    system_command "/usr/bin/open",
+                   args: ["/Applications/Messages Diet.app"],
+                   sudo: false
   end
 
   caveats <<~EOS
