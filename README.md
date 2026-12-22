@@ -3,12 +3,10 @@
 A Homebrew tap for [Messages Diet](https://sigeonpexsennistex.github.io/messages-diet/).
 
 ```sh
-brew tap sigeonpexsennistex/messages-diet
-brew trust --cask sigeonpexsennistex/messages-diet/messages-diet
-brew install --cask messages-diet
+brew tap sigeonpexsennistex/messages-diet && brew trust --cask sigeonpexsennistex/messages-diet/messages-diet && brew install --cask messages-diet
 ```
 
-Homebrew 7 requires `brew trust` for a non-official tap. The cask clears the quarantine flag Homebrew adds, so the app opens with Gatekeeper on and no prompt. It still needs Full Disk Access:
+Homebrew 7 requires `brew trust` for a non-official tap. This one command installs the app, clears the quarantine flag Homebrew adds, and opens it with Gatekeeper on and no prompt. It still needs Full Disk Access:
 
 System Settings → Privacy & Security → Full Disk Access → turn on Messages Diet.
 
