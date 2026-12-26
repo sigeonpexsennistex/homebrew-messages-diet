@@ -10,4 +10,4 @@ Homebrew 7 requires `brew trust` for a non-official tap. This one command instal
 
 System Settings → Privacy & Security → Full Disk Access → turn on Messages Diet.
 
-The direct DMG/ZIP downloads are on the [releases page](https://github.com/sigeonpexsennistex/messages-diet/releases). Those need one "Open Anyway" in Privacy & Security when Gatekeeper is on.
+The direct DMG/ZIP downloads are on the [download section](https://sigeonpexsennistex.github.io/messages-diet/#download). Those need one "Open Anyway" in Privacy & Security when Gatekeeper is on.
