@@ -15,8 +15,7 @@ cask "messages-diet" do
   # Homebrew adds its own quarantine flag to cask downloads. The app is ad-hoc
   # signed and not notarised, so without this Gatekeeper blocks the first launch.
   postflight_steps do
-    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/Messages Diet.app"]
-    run "/usr/bin/open", args: ["#{appdir}/Messages Diet.app"]
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Messages Diet.app"]
   end
 
   caveats <<~EOS
