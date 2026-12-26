@@ -1,6 +1,6 @@
 cask "messages-diet" do
   version "0.3.0"
-  sha256 "4da4ee3b895b1649407196af3d6bc258443147848dec53b2686cf8fc664add09"
+  sha256 "cc04f4033217e68aee41676cc8690978f59ab1cef01ca4a40a7b3af1cf9094b1"
 
   url "https://github.com/sigeonpexsennistex/messages-diet/releases/download/v#{version}/MessagesDiet-#{version}.dmg"
   name "Messages Diet"
