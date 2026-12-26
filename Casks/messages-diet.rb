@@ -2,7 +2,7 @@ cask "messages-diet" do
   version "0.3.0"
   sha256 "cc04f4033217e68aee41676cc8690978f59ab1cef01ca4a40a7b3af1cf9094b1"
 
-  url "https://github.com/sigeonpexsennistex/messages-diet/releases/download/v#{version}/MessagesDiet-#{version}.dmg"
+  url "https://sigeonpexsennistex.github.io/messages-diet/download/MessagesDiet-#{version}.dmg"
   name "Messages Diet"
   desc "Find, deduplicate and archive attachments in Messages"
   homepage "https://sigeonpexsennistex.github.io/messages-diet/"
